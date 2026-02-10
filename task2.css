@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th {
+    background-color: red;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    background-color: #9acd32;
+    padding: 10px;
+    border: 2px solid yellow;
+}
